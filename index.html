@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Olavo Adriel, desenvolvedor de software em React, PHP e Python.">
+  <title>Olavo Adriel | Desenvolvedor de Software</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="background-scene" aria-hidden="true">
+    <div class="light light-left"></div>
+    <div class="light light-right"></div>
+    <div class="city city-back"></div>
+    <div class="city city-front"></div>
+  </div>
+
+  <header class="site-header">
+    <nav class="nav-panel" aria-label="Navegação principal">
+      <a href="#hero" class="brand"><span>&lt;/</span> Olavo Adriel <span>&gt;</span></a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Skills</a></li>
+        <li><a href="#projetos">Laboratório</a></li>
+        <li><a href="#contatos">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Desenvolvedor de Software</p>
+        <h1>Olá, eu sou <span>Olavo Adriel</span></h1>
+        <p class="hero-description">
+          <span class="hero-highlight">Tem uma ideia? Vamos conversar!</span> <br>
+          Trabalho com resolução de bugs, evolução contínua de sistemas, atendimento técnico
+          e colaboração com equipes de análise, design e QA para entregar soluções completas.
+        </p>
+        <div class="hero-actions">
+          <a href="assets/curriculo.pdf" class="btn btn-primary" download>Baixar currículo</a>
+          <a href="#projetos" class="btn btn-ghost">Ver projetos</a>
+        </div>
+      </div>
+
+      <div class="hero-art reveal" aria-label="Espaço para imagem do programador">
+        <div class="profile-orbit"></div>
+        <div class="profile-card glass-card">
+          <div class="avatar-wrap">
+            <img src="assets/olavomemoji.png" alt="Foto de Olavo Adriel" class="avatar" id="avatar" width="160" height="160">
+            <div class="avatar-fallback" aria-hidden="true"><OA></div>
+          </div>
+          <div>
+            <strong>React • PHP • Python</strong>
+            <span>Mossoró, RN</span>
+          </div>
+        </div>
+        <div class="code-chip chip-html">HTML</div>
+        <div class="code-chip chip-css">CSS</div>
+        <div class="code-chip chip-js">JS</div>
+      </div>
+    </section>
+
+    <section class="section-grid" id="sobre">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Sobre</span>
+        <h2>Conheça um pouco sobre mim</h2>
+      </div>
+      <div class="about-card glass-card reveal">
+        <p>
+          Desenvolvedor de software na <strong>Lunar Tecnologia</strong>, com experiência em
+          criação e manutenção de APIs RESTful em PHP, interfaces interativas com React e
+          bancos relacionais como MySQL e SQL Server.
+        </p>
+        <p>
+          Trabalho com resolução de bugs, evolução contínua de sistemas, atendimento técnico
+          e colaboração com equipes de análise, design e QA para entregar soluções completas.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-grid" id="habilidades">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Skills</span>
+        <h2>Tecnologias e ferramentas</h2>
+      </div>
+      <div class="skills-board reveal">
+        <article class="skill-card glass-card"><span>HTML</span><b>01</b></article>
+        <article class="skill-card glass-card"><span>CSS</span><b>02</b></article>
+        <article class="skill-card glass-card"><span>JavaScript</span><b>03</b></article>
+        <article class="skill-card glass-card"><span>React</span><b>04</b></article>
+        <article class="skill-card glass-card"><span>PHP</span><b>05</b></article>
+        <article class="skill-card glass-card"><span>Python</span><b>06</b></article>
+        <article class="skill-card glass-card"><span>MySQL</span><b>07</b></article>
+        <article class="skill-card glass-card"><span>SQL Server</span><b>08</b></article>
+        <article class="skill-card glass-card"><span>Git</span><b>09</b></article>
+        <article class="skill-card glass-card"><span>Bash</span><b>10</b></article>
+      </div>
+    </section>
+
+    <section class="section-grid" id="projetos">
+      <div class="section-heading reveal">
+        <span class="section-kicker">Laboratório</span>
+        <h2>Projetos que já desenvolvi</h2>
+        <p>Sistemas reais criados para gestão, vendas e operação de empresas.</p>
+      </div>
+      <div class="projects-grid">
+        <!-- Template de projeto:
+        <article class="project-card glass-card reveal">
+          <div class="project-preview"></div>
+          <h3>Nome do Projeto</h3>
+          <p>Descrição breve do projeto.</p>
+          <div class="project-tags">
+            <span>React</span>
+            <span>API</span>
+          </div>
+          <a href="#">Acessar</a>
+        </article>
+        -->
+        <article class="project-card project-card-wide glass-card reveal">
+          <figure class="project-preview project-preview-image">
+            <img src="assets/projects/cfc-gois-dashboard.png" alt="Dashboard do sistema CFC Gois">
+          </figure>
+          <div class="project-info">
+            <span class="project-type">Sistema administrativo</span>
+            <h3>CFC Gois — Gestão de Autoescola</h3>
+            <p>
+              Plataforma para controle de agenda, acompanhamento de alunos,
+              relatórios operacionais e gestão financeira da empresa CFC Gois.
+            </p>
+            <div class="project-tags"><span>Dashboard</span><span>Agenda</span><span>Financeiro</span><span>Gestão</span></div>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <figure class="project-preview project-preview-image mobile-preview">
+            <img src="assets/projects/ec-vendas-mobile.png" alt="Aplicativo mobile EC Vendas">
+          </figure>
+          <div class="project-info">
+            <span class="project-type">Aplicação de vendas</span>
+            <h3>EC Vendas — Portal Imobiliário</h3>
+            <p>
+              Interface para consulta de imóveis, listagem de unidades disponíveis
+              e experiência mobile para vendedores e clientes.
+            </p>
+            <div class="project-tags"><span>Mobile</span><span>Imóveis</span><span>Vendas</span></div>
+          </div>
+        </article>
+
+        <article class="project-card glass-card reveal">
+          <figure class="project-preview project-preview-image">
+            <img src="assets/projects/ec-admin-dashboard.png" alt="Dashboard administrativo EC Admin">
+          </figure>
+          <div class="project-info">
+            <span class="project-type">Painel administrativo</span>
+            <h3>EC Admin — Gestão Imobiliária</h3>
+            <p>
+              Dashboard administrativo para monitorar imóveis, reservas, vendas,
+              conversão e indicadores da construtora EC Construtora.
+            </p>
+            <div class="project-tags"><span>Admin</span><span>Reservas</span><span>Indicadores</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact-section glass-card reveal" id="contatos">
+      <div>
+        <span class="section-kicker">Contato</span>
+        <h2>Vamos conversar?</h2>
+        <p>Fico disponível para trocar ideias, participar de projetos e construir soluções web.</p>
+      </div>
+      <ul class="contact-list">
+        <li><a href="mailto:ollavoadriel@gmail.com">ollavoadriel@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/olavo-adriel" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/olavuwdev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Olavo Adriel. Desenvolvido com HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
